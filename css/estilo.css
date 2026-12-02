@@ -1,0 +1,93 @@
+:root {
+    --fundo: #f2f5f7;
+    --texto: #1c2733;
+    --primaria: #1b5e84;
+    --primaria-escura: #134561;
+    --destaque: #f0b429;
+    --borda: #cfd8df;
+    --branco: #fff;
+    --erro: #a4262c;
+    --erro-fundo: #fde7e9;
+    --ok: #1e6b3a;
+    --ok-fundo: #e1f4e8;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    line-height: 1.55; color: var(--texto); background: var(--fundo);
+}
+h1, h2, h3 { line-height: 1.2; }
+h1 { font-size: 1.9rem; margin: 0 0 1rem; }
+h2 { font-size: 1.3rem; margin-top: 2rem; }
+a { color: var(--primaria); }
+:focus-visible { outline: 3px solid var(--destaque); outline-offset: 2px; }
+
+.topo {
+    background: var(--primaria); color: var(--branco);
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: .5rem 1.5rem; padding: .8rem 1.5rem; border-bottom: 4px solid var(--destaque);
+}
+.marca { color: var(--branco); font-weight: 700; font-size: 1.2rem; text-decoration: none; }
+.menu { display: flex; flex-wrap: wrap; gap: .25rem; }
+.menu a { color: var(--branco); text-decoration: none; padding: .4rem .8rem; border-radius: 4px; }
+.menu a:hover { background: var(--primaria-escura); }
+.menu a.sair { border: 1px solid rgba(255,255,255,.6); }
+
+.conteudo { flex: 1; width: 100%; max-width: 1000px; margin: 0 auto; padding: 2rem 1.25rem; }
+.conteudo.estreito { max-width: 460px; }
+.rodape { text-align: center; font-size: .85rem; padding: 1rem; color: #52606d; }
+
+.caixa, .detalhe {
+    background: var(--branco); border: 1px solid var(--borda); border-radius: 6px; padding: 1.5rem;
+}
+label { display: block; font-weight: 600; margin: 1rem 0 .3rem; }
+input, textarea {
+    width: 100%; padding: .6rem .7rem; font: inherit; color: inherit;
+    border: 1px solid #8795a1; border-radius: 4px; background: var(--branco);
+}
+.campo-senha { display: flex; gap: .4rem; }
+.toggle-senha {
+    font: inherit; padding: 0 .8rem; cursor: pointer; background: var(--fundo);
+    border: 1px solid #8795a1; border-radius: 4px; color: var(--texto);
+}
+.aux { text-align: center; margin-top: 1.2rem; }
+
+.botao {
+    display: inline-block; margin-top: 1.2rem; padding: .65rem 1.2rem; font: inherit; font-weight: 600;
+    color: var(--branco); background: var(--primaria); border: 2px solid var(--primaria);
+    border-radius: 4px; cursor: pointer; text-decoration: none;
+}
+.botao:hover { background: var(--primaria-escura); border-color: var(--primaria-escura); }
+.botao.secundario { background: transparent; color: var(--primaria); }
+.botao.secundario:hover { background: var(--primaria); color: var(--branco); }
+.botao.perigo { background: transparent; color: var(--erro); border-color: var(--erro); }
+.botao.perigo:hover { background: var(--erro); color: var(--branco); }
+
+.msg { padding: .8rem 1rem; border-radius: 4px; margin-bottom: 1.2rem; border-left: 5px solid; }
+.msg.erro { background: var(--erro-fundo); color: var(--erro); border-color: var(--erro); }
+.msg.sucesso { background: var(--ok-fundo); color: var(--ok); border-color: var(--ok); }
+.erros-js { background: var(--erro-fundo); color: var(--erro); border-left: 5px solid var(--erro);
+    padding: .6rem 1rem; border-radius: 4px; }
+.erros-js ul { margin: 0; padding-left: 1.2rem; }
+
+.grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.cartao {
+    background: var(--branco); border: 1px solid var(--borda); border-left: 5px solid var(--primaria);
+    border-radius: 6px; padding: 1.1rem;
+}
+.cartao h3 { margin: 0 0 .6rem; font-size: 1.15rem; }
+.info { margin: .2rem 0; }
+.acoes { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.acoes form { margin: 0; }
+.cartao .botao { margin-top: .8rem; }
+.vazio { background: var(--branco); border: 1px dashed var(--borda); padding: 1.2rem; border-radius: 6px; }
+
+@media (max-width: 600px) {
+    h1 { font-size: 1.5rem; }
+    .topo { padding: .8rem 1rem; }
+    .menu { width: 100%; }
+    .menu a { flex: 1 1 45%; text-align: center; background: var(--primaria-escura); }
+    .conteudo { padding: 1.2rem .9rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

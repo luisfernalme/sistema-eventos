@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "nome": "ht",
+        "email": "heitor@gmail.com",
+        "senha": "$2y$12$4HXRMYyX3z4oK49LrW1\/MOj6yBsxijb4HXZMxF1ZQeFMBodrlgZpm"
+    },
+    {
+        "id": 2,
+        "nome": "Usuário Teste",
+        "email": "teste@ufv.br",
+        "senha": "$2y$10$tkIbKPVpakB3wSt6VYARDuCV93VgkXnIfC2RKWdnxiVkiUhtl5P9G"
+    }
+]
